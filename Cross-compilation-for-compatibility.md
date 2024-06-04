@@ -44,7 +44,7 @@ create a crosscompilation CMake File
 
 
 	# where is the target environment located
-	set(CMAKE_FIND_ROOT_PATH  ~/crosscompile/sys_root)
+	set(CMAKE_FIND_ROOT_PATH  ~/crosscompile/sysroot)
 
 	# adjust the default behavior of the FIND_XXX() commands:
 	# search programs in the host environment
@@ -54,7 +54,7 @@ create a crosscompilation CMake File
 	set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
 	set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
 
-	set(CMAKE_SYSROOT ~/crosscompile/sys_root)
+	set(CMAKE_SYSROOT ~/crosscompile/sysroot)
 	
 	
 clone Repository
