@@ -57,7 +57,7 @@ clone Repository
     cd 2ship2harkinian
     git submodule update --init
 
-Quick ugly patch to compile OTR
+Quick ugly patch to compile OTR in case it fails because of a missing header
 
     cd OTRExporter/OTRExporter
     ln -s ~/crosscompile/sysroot/usr/local/include/tinyxml2.h tinyxml2.h
