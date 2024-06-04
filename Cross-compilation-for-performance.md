@@ -5,7 +5,7 @@ Build a working chroot using https://github.com/JeodC/PortMaster-ShipOfHarkinian
 
 In wsl2 Ubuntu :
 
-    sudo apt -y install wget gcc g++ git cmake ninja-build lsb-release libsdl2-dev libpng-dev libsdl2-net-dev libzip-dev zipcmp zipmerge ziptool nlohmann-json3-dev libtinyxml2-dev libspdlog-dev libboost-dev libopengl-dev libglew-dev
+    sudo apt -y install wget gcc g++ git cmake ninja-build lsb-release libsdl2-dev libpng-dev libsdl2-net-dev libzip-dev zipcmp zipmerge ziptool nlohmann-json3-dev libtinyxml2-dev libspdlog-dev libboost-dev libopengl-dev libglew-dev gcc-12-aarch64-linux-gnu g++-12-aarch64-linux-gnu
 
 All of those are necessary on the host machine to create the 2s2h.o2r file
 
